@@ -1,0 +1,70 @@
+/* THEME VARIABLES */
+:root{
+    --bg:#ffffff;
+    --text:#000000;
+    --input-bg:#ffffff;
+    --border:#ccc;
+    --button-bg:#007bff;
+    --button-text: #ffffff;
+    --delete-bg: #dc3545;
+}
+
+/* Dark mode varaibles override */
+
+.dark{
+    --bg:#1e1e1e;
+    --text:#ffffff;
+    --input-bg:#2c2c2c;
+    --border:#444;
+    --button-bg:#3391ff;
+    --delete-bg: #ff5555;  
+}
+
+/* GLOBAL STYLE */
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 40px auto;
+    max-width: 600px;
+    background: var(--bg);
+    color: var(--text);
+    transition: background 0.3s, color 0.3s;
+}
+h1{
+    text-align: center;
+}
+form, .item{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+input[type="text"]{
+    flex: 1;
+    padding: 8px;
+    background: var(--input-bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+}
+button{
+    padding: 8px 12px;
+    border: none;
+    background: var(--button-bg);
+    color: var(--button-text);
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover{background: #0056b3;}
+.delete-btn{
+    background: var(--delete-bg);
+}
+.delete-btn:hover{
+    background: #a71d2a;
+}
+
+#theme-toggle{
+    margin-bottom: 20px;
+    width: 100%;
+    padding: 8px;
+}
